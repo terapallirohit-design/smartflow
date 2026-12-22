@@ -1,0 +1,6 @@
+pygame
+streamlit
+pandas
+numpy
+plotly
+pytest
