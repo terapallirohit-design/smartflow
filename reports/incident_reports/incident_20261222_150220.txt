@@ -1,0 +1,8 @@
+SMARTFLOW AI - SIMULATED INCIDENT REPORT
+Time: 2026-12-22 15:02:20
+Incident: Simulated road accident
+Approach: E
+Severity: LOW
+Vehicles queued behind incident: 1
+Recommended response: Police / LTA traffic-management review
+Status: SIMULATED ONLY - NO REAL AUTHORITY CONTACTED
